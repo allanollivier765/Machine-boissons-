@@ -5,21 +5,36 @@ int main(void)
 {
     int choix;
     int continuer = 1;
+    int codeProprietaire;
+    int choixProprietaire;
 
     printf("Hola, bienvenue dans le meilleur distributeur de boissons\n");
 
+    do
+    {
+        printf("Definir le code proprietaire : ");
+        codeProprietaire = saisirEnt();
+
+        if (feof(stdin) || ferror(stdin))
+        {
+            return 0;
+        }
+
+    } while (codeProprietaire < 0);
+
     while (continuer == 1)
     {
-        afficherMenu();
+        afficherleMenu();
 
-        choix = saisirEntier();
+        printf("Votre choix : ");
+        choix = saisirEnt();
 
         if (feof(stdin) || ferror(stdin))
         {
             break;
         }
 
-        if (choixValide(choix) == 1)
+        if (choixquimarche(choix) == 1)
         {
             switch (choix)
             {
@@ -44,11 +59,58 @@ int main(void)
                     break;
 
                 case 8:
-                    printf("Etat de la caisse\n");
+                    if (verifierleCode(codeProprietaire) == 1)
+                    {
+                        printf("Etat de la caisse\n");
+                        printf("Module Caisse en attente\n");
+                    }
                     break;
 
                 case 9:
-                    printf("Menu proprietaire\n");
+                    if (verifierleCode(codeProprietaire) == 1)
+                    {
+                        do
+                        {
+                            afficherLemenuproprietaire();
+
+                            printf("Votre choix : ");
+                            choixProprietaire = saisirEnt();
+
+                            if (feof(stdin) || ferror(stdin))
+                            {
+                                continuer = 0;
+                                break;
+                            }
+
+                            switch (choixProprietaire)
+                            {
+                                case 1:
+                                    printf("Approvisionnement\n");
+                                    printf("Module Boissons en attente\n");
+                                    break;
+
+                                case 2:
+                                    printf("Cloture de la journee\n");
+                                    printf("Module Statistiques en attente\n");
+                                    break;
+
+                                case 3:
+                                    printf("Arret de la machine\n");
+                                    continuer = 0;
+                                    break;
+
+                                case 0:
+                                    printf("Retour au menu principal\n");
+                                    break;
+
+                                default:
+                                    printf("Choix invalide\n");
+                                    break;
+                            }
+
+                        } while (choixProprietaire != 0 &&
+                                 continuer == 1);
+                    }
                     break;
             }
         }
@@ -57,6 +119,8 @@ int main(void)
             printf("Choix invalide !\n");
         }
     }
+
+    printf("Merci et a bientot !\n");
 
     return 0;
 }
