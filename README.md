@@ -9,14 +9,15 @@ L'objectif est de réaliser une machine fonctionnelle capable de gérer les vent
 
 Notre équipe est composée de trois membres :
 
-- Membre 1 : Allan OLLIVIER            – Responsable des modules Caisse et Statistiques.
+- Membre 1 : Allan OLLIVIER            – Responsable des modules Statistiques.
 - Membre 2 : Alexis CHODRON DE COURCEL – Responsable du module Boissons.
 - Membre 3 : Ryan DAOUD                – Responsable du module Interface.
+- Membre 4 : Léa Martin                – Responsable du module Caisse.  
 
 ## 3. Répartition des modules et des responsabilités
 
 ### Module 1 : Caisse
-Responsable : Allan OLLIVIER
+Responsable : Léa MARTIN
 
 Fichiers : "caisse.h" et "caisse.c"
 
