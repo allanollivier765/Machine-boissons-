@@ -22,3 +22,15 @@ void afficherleMenu(void)
 
     printf("\nVotre choix : %d ", choix);
 }
+int choixquimarche(int choix)
+{
+    if ((choix >= 1 && choix <= 5) ||
+        choix == 8 || choix == 9)
+    {
+        return 1;
+    }
+    else
+    {
+        return 0;
+    }
+}
