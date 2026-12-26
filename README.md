@@ -7,7 +7,7 @@ L'objectif est de réaliser une machine fonctionnelle capable de gérer les vent
 
 ## 2. Membres de l'équipe
 
-Notre équipe est composée de trois membres :
+Notre équipe est composée de quatres membres :
 
 - Membre 1 : Allan OLLIVIER            – Responsable des modules Statistiques.
 - Membre 2 : Alexis CHODRON DE COURCEL – Responsable du module Boissons.
