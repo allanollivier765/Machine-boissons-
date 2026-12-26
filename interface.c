@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include "interface.h"
 
-void afficherMenu(void)
+void afficherleMenu(void)
 {
     printf("\n====================================\n");
     printf("    DISTRIBUTEUR DE BOISSONS\n");
