@@ -1,13 +1,13 @@
 #define INTERFACE_H
 
-void afficherMenu(void);
+void afficherleMenu(void);
 
-int saisirEntier(void);
+int saisirEnt(void);
 
-int choixValide(int choix);
+int choixquimarche(int choix);
 
-int verifierCode(int codeProprietaire);
+int verifierleCode(int codeProprietaire);
 
-void afficherMenuProprietaire(void);
+void afficherLemenuproprietaire(void);
 
 #endif
