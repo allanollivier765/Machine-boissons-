@@ -29,11 +29,7 @@ int main(void)
         printf("Votre choix : ");
         choix = saisirEnt();
 
-        if (feof(stdin) || ferror(stdin))
-        {
-            break;
-        }
-
+        
         if (choixquimarche(choix) == 1)
         {
             switch (choix)
@@ -76,11 +72,6 @@ int main(void)
                             printf("Votre choix : ");
                             choixProprietaire = saisirEnt();
 
-                            if (feof(stdin) || ferror(stdin))
-                            {
-                                continuer = 0;
-                                break;
-                            }
 
                             switch (choixProprietaire)
                             {
