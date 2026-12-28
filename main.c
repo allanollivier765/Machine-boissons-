@@ -15,10 +15,6 @@ int main(void)
         printf("Definir le code proprietaire : ");
         codeProprietaire = saisirEnt();
 
-        if (feof(stdin) || ferror(stdin))
-        {
-            return 0;
-        }
 
     } while (codeProprietaire < 0);
 
