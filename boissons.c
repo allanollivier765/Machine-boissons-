@@ -1,8 +1,8 @@
-#include <stdlib.h>
+#include <limits.h>
 #include <stdio.h>
-#include "boisson.h"
+#include "boissons.h"
 
-char *nom(int boisson)
+char *nomboisson(int boisson)
 {
     switch (boisson) {
         case 0: return "Cappuccino";
@@ -15,7 +15,7 @@ char *nom(int boisson)
 }
 
 /* Prix en centimes */
-int prix(int boisson)
+int prixboisson(int boisson)
 {
     switch (boisson) {
         case 0: return 80;
@@ -112,7 +112,7 @@ void affichagemenu(const Boisson catalogue[])
 }
 
 /* Affichage de tous les stocks, pour le proprietaire */
-void boissons_afficher_stocks(const Boisson catalogue[])
+void affichagestocks(const Boisson catalogue[])
 {
     int boisson;
 
