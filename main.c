@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include "interface.h"
+#include "boisson.h"
 
 int main(void)
 {
