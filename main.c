@@ -101,6 +101,22 @@ int main(void)
                     }
                     break;
             }
+             if (choix >= 1 && choix <= NB_BOISSONS)
+            {
+                boisson = choix - 1;
+
+                if (boissonsdisponible(catalogue, boisson) == 0)
+                {
+                    printf("Boisson en rupture de stock\n");
+                }
+                else
+                {
+                    /* Module Caisse : paiement et monnaie ici */
+
+                    retraitboisson(catalogue, boisson);
+                    printf("Boisson servie\n");
+                }
+            }
         }
         else
         {
