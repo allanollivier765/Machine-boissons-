@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include "boisson.h"
 
-char *nom_boisson(int boisson)
+char *nom(int boisson)
 {
     switch (boisson) {
         case 0: return "Cappuccino";
@@ -15,7 +15,7 @@ char *nom_boisson(int boisson)
 }
 
 /* Prix en centimes */
-int prix_boisson(int boisson)
+int prix(int boisson)
 {
     switch (boisson) {
         case 0: return 80;
