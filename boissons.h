@@ -1,5 +1,4 @@
-/* Module 2 : Boissons
-   Responsable : Prénom NOM */
+
 #ifndef BOISSONS_H
 #define BOISSONS_H
 
